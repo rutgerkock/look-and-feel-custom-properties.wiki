@@ -9,7 +9,7 @@ Ik gebruik deze custom properties bijvoorbeeld tijdens het aangeven van het lett
 Zie css: https://github.com/rutgerkock/look-and-feel-custom-properties/blob/e2aa9f448ad5480c113af8a428487f71deacae85/style.css#L72-L77
 
 ## Bouwen
-Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende elementen in sections gezet. Ik ben begonnen met een element namaken, de artikelen. Dat zag er zo uit:
+Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende elementen in sections gezet. Ik heb de elementen gestyled volgens de zelfde structuur als die ik in HTML heb toegepast. De artikelen beginnen met een h2, dan een div, dan een img, enz. Mijn css heeft ook deze volgorde, om het overzichtelijk te houden. Ik ben begonnen met een element namaken, de artikelen. Dat zag er zo uit:
 
 
     <section>
