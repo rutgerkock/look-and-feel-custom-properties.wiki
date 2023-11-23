@@ -8,6 +8,7 @@ Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde na
 
 
   /* Change favorite color to match images */
+
   /*Green dark 190 - Green 171 - Grren Blue 200*/
 
   --hue-color: 190;
@@ -44,6 +45,8 @@ Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde na
   --green: #4ecd5d;
 
   --darkblue: #384b61;
+***
+
 
 
   /*========== Font and typography ==========*/
