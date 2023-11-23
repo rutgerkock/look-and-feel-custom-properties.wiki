@@ -43,9 +43,8 @@ Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde na
   --lg-bg: #fafafa;
 
   --green: #4ecd5d;
-***
+
   --darkblue: #384b61;
-***
 
 
 
@@ -121,19 +120,30 @@ Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde na
 ## Bouwen
 Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende elementen in sections gezet. Ik ben begonnen met een element namaken, de artikelen. Dat zag er zo uit:
 `    <section>
+
         <h2>Artikelen</h2>
+
             <div class="portfolio__content mix klimaatadaptatie">
+
                 <img src="https://www.spatwater.nl/assets/img/projects1.png" alt="portfolio1" class="portfolio__img">
+
                 <div class="portfolio__data">
+
                     <span class="portfolio__subtitle">Klimaatadaptatie</span>
+
                     <h2 class="portfolio__name">Gemeente Amstelveen</h2>
+
                     <p class="portfolio__descr">
                         Gemeente Amstelveen heeft SPATwater gevraagd om op een innovatieve, 
                         creatieve en inclusieve manier elke inwoner van Amstelveen een 
                         persoonlijk en op maat gemaakt klimaatadaptief advies te geven.
+
                     </p>
+
                 </div>
+
             </div>
+
     </section>`
 
 Ik kan vervolgens aan de hand van de duidelijke naamgeving makkelijk mijn styling toepassen en heb de juiste kleur door gebruik te maken van de custom properties.
