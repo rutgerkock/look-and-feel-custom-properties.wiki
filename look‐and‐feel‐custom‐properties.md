@@ -121,7 +121,7 @@ Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde na
 Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende elementen in sections gezet. Ik ben begonnen met een element namaken, de artikelen. Dat zag er zo uit:
 
 
-` <section>
+    <section>
 
         <h2>Artikelen</h2>
 
@@ -146,7 +146,7 @@ Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende e
 
             </div>
 
-    </section>`
+    </section>
 
 Ik kan vervolgens aan de hand van de duidelijke naamgeving makkelijk mijn styling toepassen en heb de juiste kleur door gebruik te maken van de custom properties.
 `h2 {
