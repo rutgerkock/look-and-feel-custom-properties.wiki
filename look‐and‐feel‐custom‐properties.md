@@ -34,4 +34,11 @@ Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende e
 
     </section>
 
-Ik kan vervolgens aan de hand van de duidelijke naamgeving makkelijk mijn styling toepassen en heb de juiste kleur door gebruik te maken van de custom properties.
+Ik kan vervolgens aan de hand van de duidelijke naamgeving makkelijk mijn styling toepassen en heb de juiste kleur door gebruik te maken van de custom properties. Dit was de styling om artikelen in de huisstijl te krijgen:
+
+https://github.com/rutgerkock/look-and-feel-custom-properties/blob/e2aa9f448ad5480c113af8a428487f71deacae85/style.css#L84-L119
+
+Resultaat:
+
+![image](https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/9d9276cf-ab1c-4958-ba85-dac9e0677849)
+
