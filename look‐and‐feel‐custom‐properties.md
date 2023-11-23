@@ -49,3 +49,12 @@ Resultaat:
 <img width="300px" src="https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/9d9276cf-ab1c-4958-ba85-dac9e0677849" alt="voorbeeld artikel">
 
 
+Vervolgens heb ik de contact-button nagemaakt volgens de huisstijl. Met behulp van custom properties voor de kleuren. Er is geen active of hover state op deze button.
+
+Zie css:
+https://github.com/rutgerkock/look-and-feel-custom-properties/blob/93435cd2fc39fc241ddf60b18c00eb0bbee28535/style.css#L123-L137
+
+Resultaat:
+<img width="300px" src="https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/8e672b44-3c1e-4cc4-b05c-042b0c29fc4e" alt="voorbeeld knop">
+
+
