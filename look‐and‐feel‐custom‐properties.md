@@ -59,7 +59,8 @@ Resultaat:
 <img width="300px" src="https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/8e672b44-3c1e-4cc4-b05c-042b0c29fc4e" alt="voorbeeld knop">
 
 
-Ook heb ik een stukje over de lettertypes toegevoegd, hier laat ik de custom properties rondom het lettertype zien. 
+
+Ook heb ik een stukje over de lettertypes toegevoegd, hier laat ik de custom properties rondom het lettertype zien. Dit zijn de meest voorkomende lettertypes binnen de Spatwater huisstijl, niet alle varianten.
 
 Zie css:
 https://github.com/rutgerkock/look-and-feel-custom-properties/blob/c68799a4c9779bf018373419bfea7b8546eecd0d/style.css#L88-L106
