@@ -1,6 +1,8 @@
 ## Analyseren
 Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde namaken en heb in de in mijn css bestand alle relevante custom properties van Spatwater opgeschreven. Dat waren deze: 
 
+https://github.com/rutgerkock/look-and-feel-custom-properties/blob/e2aa9f448ad5480c113af8a428487f71deacae85/style.css#L5-L63 
+
 ## Bouwen
 Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende elementen in sections gezet. Ik ben begonnen met een element namaken, de artikelen. Dat zag er zo uit:
 
