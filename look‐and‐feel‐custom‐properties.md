@@ -40,5 +40,7 @@ https://github.com/rutgerkock/look-and-feel-custom-properties/blob/e2aa9f448ad54
 
 Resultaat:
 
-<img src="https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/9d9276cf-ab1c-4958-ba85-dac9e0677849" alt="voorbeeld artikel" style="width:auto; height:200px;"/>
+
+<img width="100px" src="https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/9d9276cf-ab1c-4958-ba85-dac9e0677849" alt="voorbeeld artikel">
+
 
