@@ -1,63 +1,120 @@
 ## Analyseren
 Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde namaken en heb in de in mijn css bestand alle relevante custom properties van Spatwater opgeschreven. Dat waren deze: 
-`--header-height: 4rem;
+
+
+--header-height: 4rem;
 
   /*========== Colors ==========*/
+
+
   /* Change favorite color to match images */
+
   /*Green dark 190 - Green 171 - Grren Blue 200*/
+
   --hue-color: 190;
 
   /* HSL color mode */
+
+
   --first-color: hsl(var(--hue-color), 64%, 22%);
+
   --first-color-second: hsl(var(--hue-color), 64%, 22%);
+
   --first-color-alt: hsl(var(--hue-color), 64%, 15%);
+
   --title-color: hsl(var(--hue-color), 64%, 18%);
+
   --text-color: hsl(var(--hue-color), 24%, 35%);
+
   --text-color-light: hsl(var(--hue-color), 8%, 60%);
+
   --input-color: hsl(var(--hue-color), 24%, 97%);
+
   --body-color: hsl(var(--hue-color), 100%, 99%);
+
   --white-color: #FFF;
+
   --scroll-bar-color: hsl(var(--hue-color), 12%, 90%);
+
   --scroll-thumb-color: hsl(var(--hue-color), 12%, 75%);
+
   --spat: #7faec5;
+
   --lg-bg: #fafafa;
+
   --green: #4ecd5d;
+
   --darkblue: #384b61;
 
+
   /*========== Font and typography ==========*/
+
+
   --body-font: 'Open Sans', sans-serif;
+
   --title-font: 'Raleway', sans-serif;
+
   --biggest-font-size: 2.5rem;
+
   --h1-font-size: 1.5rem;
+
   --h2-font-size: 1.6rem;
+
   --h3-font-size: 1rem;
+
   --normal-font-size: .938rem;
+
   --small-font-size: .813rem;
+
   --smaller-font-size: .75rem;
 
+
   /*========== Font weight ==========*/
+
+
   --font-medium: 500;
+
   --font-semi-bold: 600;
 
+
   /*========== Margenes Bottom ==========*/
+
+
   --mb-0-25: .25rem;
+
   --mb-0-5: .5rem;
+
   --mb-0-75: .75rem;
+
   --mb-1: 1rem;
+
   --mb-1-25: 1.25rem;
+
   --mb-1-5: 1.5rem;
+
   --mb-2: 2rem;
+
   --mb-2-5: 2.5rem;
 
+
   /*========== z index ==========*/
+
+
   --z-tooltip: 10;
+
   --z-fixed: 100;
 
+
   /*========== Hover overlay ==========*/
+
+
   --img-transition: .3s;
+
   --img-hidden: hidden;
+
   --img-scale: scale(1.1);
-}`
+}
+
 
 ## Bouwen
 Ik ben begonnen met de basis HTML stuctuur, en heb vervolgens de verschillende elementen in sections gezet. Ik ben begonnen met een element namaken, de artikelen. Dat zag er zo uit:
