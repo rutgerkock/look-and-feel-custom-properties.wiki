@@ -1,9 +1,11 @@
 ## Analyseren
-Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde namaken en heb in de in mijn css bestand alle relevante custom properties van Spatwater opgeschreven. In de root staan alle custom properties genoteerd met duidelijke namen, in de bij behoordende categorie. Zie css: 
+Ik heb onze living styleguide erbij gepakt en gekeken welke opjecten ik wilde namaken en heb in de in mijn css bestand alle relevante custom properties van Spatwater opgeschreven. In de root staan alle custom properties genoteerd met duidelijke namen, in de bij behoordende categorie. 
+Zie css: 
 
 https://github.com/rutgerkock/look-and-feel-custom-properties/blob/e2aa9f448ad5480c113af8a428487f71deacae85/style.css#L5-L63 
 
 Ik gebruik deze custom properties bijvoorbeeld tijdens het aangeven van het lettertype op de pagina, de achtergrondkleuren of de textkleur. 
+
 Zie css: https://github.com/rutgerkock/look-and-feel-custom-properties/blob/e2aa9f448ad5480c113af8a428487f71deacae85/style.css#L72-L77
 
 ## Bouwen
