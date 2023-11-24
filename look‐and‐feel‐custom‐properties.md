@@ -69,3 +69,7 @@ Resultaat:
 
 <img width="300px" src="https://github.com/rutgerkock/look-and-feel-custom-properties/assets/114153177/0d063afc-9bf0-46c0-b612-e68bd58f72e6" alt="voorbeeld knop">
 
+
+
+## Feedback
+Gebruik voor zoveel mogelijk custom properties, denk aan border-radius en box-shadow. Ook duidelijke namen voor variabelen, schrijf zoveel mogelijk uit.
